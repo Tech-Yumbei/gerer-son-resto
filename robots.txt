@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tech-yumbei.github.io/gerer-son-resto/sitemap.xml
